@@ -1,0 +1,29 @@
+# Compiled class files
+*.class
+
+# Eclipse build output
+bin/
+out/
+
+# Maven/Gradle
+target/
+.gradle/
+build/
+
+# JUnit standalone jar (if downloaded)
+lib/*.jar
+
+# IDE files
+.metadata/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Eclipse workspace
+*~
+*.tmp
+*.log
